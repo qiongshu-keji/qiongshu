@@ -1,0 +1,15 @@
+# 编译产物与历史文件，不进源码仓库
+*.exe
+*.elf
+*.zip
+*.qsc
+*.qs
+*.qsc1
+*.code
+*.seg
+*.bin
+*.lnk
+*.png
+*.jpg
+*.jpeg
+*.log

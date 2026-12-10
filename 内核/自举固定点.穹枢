@@ -1,0 +1,8 @@
+说 「=== 自举固定点校验（Windows 版） ==」
+记住 甲 是 清单（「/c」，「certutil -hashfile 自举\reald2.穹枢 MD5」）
+记住 果一 是 启动文（「cmd.exe」，甲）
+说 果一
+记住 乙 是 清单（「/c」，「certutil -hashfile 穹枢运行时-修复版.exe MD5」）
+记住 果二 是 启动文（「cmd.exe」，乙）
+说 果二
+说 「=== 固定点校验完毕 ==」

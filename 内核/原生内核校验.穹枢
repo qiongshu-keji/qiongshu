@@ -1,0 +1,14 @@
+说 「=== 穹枢内核构件指纹校验（Windows 版） ==」
+记住 甲 是 清单（「/c」，「certutil -hashfile 穹枢运行时.exe MD5」）
+记住 果一 是 启动文（「cmd.exe」，甲）
+说 「解释器 穹枢运行时.exe」
+说 果一
+记住 乙 是 清单（「/c」，「certutil -hashfile 穹枢运行时-修复版.exe MD5」）
+记住 果二 是 启动文（「cmd.exe」，乙）
+说 「虚拟机 穹枢运行时-修复版.exe」
+说 果二
+记住 丙 是 清单（「/c」，「certutil -hashfile 自举\reald2.穹枢 MD5」）
+记住 果三 是 启动文（「cmd.exe」，丙）
+说 「自举编译器 自举\reald2.穹枢」
+说 果三
+说 「=== 指纹校验完毕 ==」
